@@ -203,7 +203,7 @@ export default function Hero() {
       {/* Scroll hint */}
       <button
         onClick={() => document.getElementById('intro')?.scrollIntoView({ behavior: 'smooth' })}
-        className="absolute bottom-2 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/40 transition-colors hover:text-white/70 md:bottom-16"
+        className="absolute bottom-(-8) left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/40 transition-colors hover:text-white/70 md:bottom-16"
         data-cursor="hover"
         aria-label="Scroll down"
       >
